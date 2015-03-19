@@ -1,0 +1,1 @@
+Thanks goes to [Simon Stewart](http://code.google.com/u/simon.m.stewart/) for the name!
